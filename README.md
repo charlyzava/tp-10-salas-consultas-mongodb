@@ -441,15 +441,3 @@ prevista en esta unidad.
 - [x] Contrato de `/estado` confirmado contra los PDF del TP 09 y TP 10.
 - [x] Repositorio GitHub accesible y comprobado con la URI de Atlas.
 
-## 14. Pendientes antes de subir
-
-1. **GitHub:** crear el repositorio, subir el proyecto **sin** `.env` ni
-   `node_modules`, y verificar que GitHub renderice las cinco imágenes de
-   `img/`. La URI real de Atlas queda solo en `.env`, fuera del repo.
-2. **Opcional:** exportar la colección de Postman. Las capturas ya cubren
-   la consigna (“capturas **o** colección”), pero la exportación sería un
-   respaldo adicional.
-
-La evidencia de esta auditoría es la tabla de la sección 11. Lo que no se
-ejecutó o no se confirmó queda marcado como pendiente y no se presenta
-como realizado.
